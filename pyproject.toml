@@ -27,6 +27,7 @@ test = ["pytest", "requests"]
 Homepage = "https://github.com/emkay-voice/ovos-network-log"
 Format = "https://github.com/emkay-voice/emkay/blob/main/docs/network-log.md"
 Guardian = "https://github.com/emkay-voice/ovos-skill-guardian"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-network-log/main/icon.png"
 
 [tool.hatch.version]
 path = "ovos_network_log/__init__.py"
