@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#000000' width='50' height='50' style='vertical-align:bottom'/> ovos-network-log
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-network-log/main/icon.png' card_color='#000000' width='50' height='50' style='vertical-align:bottom'/> ovos-network-log
 
 A network log for [OpenVoiceOS](https://openvoiceos.org): every request OVOS
 and its skills and plugins make – when, to which host, who asked – so what the
